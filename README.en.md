@@ -51,7 +51,6 @@ The address: **`https://mcp.honear.fr/mcp`**, with no account and no key.
 - **Claude** (claude.ai, the app): Settings, Connectors, "Add custom connector", with "No sign-in" for authentication.
   Otherwise claude.ai looks for an OAuth sign-in the server does not have, and answers "Couldn't register…".
 - **Claude Code**: `claude mcp add --transport http honear https://mcp.honear.fr/mcp`.
-- **ChatGPT**, **VS Code**: as a connector, or as an HTTP MCP server, at the same address (not tried yet).
 
 ## Beyond a night with friends
 

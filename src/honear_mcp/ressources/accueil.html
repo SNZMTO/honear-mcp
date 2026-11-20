@@ -20,7 +20,6 @@ code { font: .92em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; backgroun
 dl { margin: 0; }
 dt { font-weight: 600; margin-top: 1rem; }
 dd { margin: .25rem 0 0; }
-.essai { color: var(--doux); font-size: .9rem; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--cadre); color: var(--doux); font-size: .9rem; }
 </style>
 </head>
@@ -29,7 +28,7 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--cadre)
 <h1>Le MCP de Honear</h1>
 <p class="chapeau">Des playlists de blind test qui n’existent nulle part, faites par ton assistant, jouées sur <a href="https://honear.fr">honear.fr</a>.</p>
 
-<p>« Des chansons avec une couleur dans le titre », « les génériques des dessins animés des années 90 », « les 30 ans de Léa, fan de Beyoncé et de variété » : demande-la à Claude, à ChatGPT ou à un autre assistant branché sur ce serveur. Ton assistant choisit les titres ; le serveur les retrouve chez Deezer, écarte ce qui se joue mal (pas d’extrait, une version live, un remix, un karaoké, un doublon), range du plus connu au moins connu, et te donne le lien de la partie.</p>
+<p>« Des chansons avec une couleur dans le titre », « les génériques des dessins animés des années 90 », « les 30 ans de Léa, fan de Beyoncé et de variété » : demande-la à Claude ou à un autre assistant branché sur ce serveur. Ton assistant choisit les titres ; le serveur les retrouve chez Deezer, écarte ce qui se joue mal (pas d’extrait, une version live, un remix, un karaoké, un doublon), range du plus connu au moins connu, et te donne le lien de la partie.</p>
 
 <h2>L’ajouter</h2>
 <p>Son adresse : <code>https://mcp.honear.fr/mcp</code>. Sans compte, sans clé.</p>
@@ -38,10 +37,6 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--cadre)
 <dd>Paramètres, Connecteurs, « Ajouter un connecteur personnalisé » : un nom (Honear), l’adresse ci-dessus, et « No sign-in » (sans connexion) pour l’authentification. Sinon, claude.ai cherche une connexion que le serveur n’a pas, et répond « Couldn’t register… ».</dd>
 <dt>Claude Code</dt>
 <dd><code>claude mcp add --transport http honear https://mcp.honear.fr/mcp</code></dd>
-<dt>ChatGPT <span class="essai">(non essayé)</span></dt>
-<dd>Paramètres, Applications et connecteurs : un connecteur personnalisé, avec l’adresse ci-dessus.</dd>
-<dt>VS Code <span class="essai">(non essayé)</span></dt>
-<dd>La commande « MCP: Add Server », en HTTP, avec l’adresse ci-dessus.</dd>
 </dl>
 
 <h2>Ensuite</h2>

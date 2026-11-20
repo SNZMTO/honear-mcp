@@ -57,7 +57,6 @@ L'adresse : **`https://mcp.honear.fr/mcp`**, sans compte ni clé.
   (sans connexion) pour l'authentification. Sinon, claude.ai cherche une connexion OAuth que le serveur n'a pas, et répond
   « Couldn't register… ».
 - **Claude Code** : `claude mcp add --transport http honear https://mcp.honear.fr/mcp`.
-- **ChatGPT**, **VS Code** : en connecteur, ou en serveur MCP HTTP, à la même adresse (pas encore essayés).
 
 ## Au-delà de la soirée entre potes
 
